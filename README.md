@@ -1,2 +1,3 @@
-# udayamanoj.github.io
-Personal portfolio | Computer vision, autonomous systems and AI orchestration
+# Manoj Kumar U | Autonomy Portfolio
+
+Personal portfolio with static HTML, CSS, JavaScript and image assets. Hosted with GitHub Pages.

@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manoj Kumar U | Autonomy & Perception</title><meta name="description" content="Manoj Kumar U, an automotive systems engineer working across perception, integration and vehicle validation.">
+<meta name="theme-color" content="#101414"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:dark;--bg:#101414;--panel:#151c1b;--ink:#f1f5ef;--soft:#b5c0b9;--line:#35423d;--mint:#a8f4cd;--ochre:#f2cc8f;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,sans-serif}a{color:var(--mint);text-underline-offset:.24em}a:hover{color:white}a:focus-visible{outline:2px solid var(--ochre);outline-offset:5px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.035em}h1{font-size:clamp(3rem,8vw,7rem);font-weight:720}h2{font-size:clamp(2rem,5vw,4rem)}h3{font-size:1.4rem}.wrap{width:min(1120px,calc(100% - 3rem));margin:auto}.bar{border-bottom:1px solid var(--line)}.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:4.25rem}.mark{font:700 1rem var(--mono);border:1px solid var(--mint);padding:.45rem .5rem;text-decoration:none}nav{display:flex;gap:clamp(.8rem,3vw,2rem);flex-wrap:wrap}nav a{font: .875rem var(--mono);color:var(--soft);text-decoration:none}.eyebrow,.meta,.tag,.capt{font:.875rem/1.45 var(--mono);color:var(--mint);letter-spacing:.035em}.hero{display:grid;grid-template-columns:1.35fr .9fr;gap:clamp(1.75rem,5vw,5rem);align-items:center;padding:clamp(3.5rem,9vw,8rem) 0}.hero h1{margin:.7rem 0 1rem}.lead{font-size:clamp(1.18rem,2.35vw,1.62rem);line-height:1.4;max-width:32ch}.intro{color:var(--soft);max-width:57ch;margin:1rem 0 1.75rem}.links{display:flex;gap:1rem 1.4rem;flex-wrap:wrap;align-items:center}.button{border:1px solid var(--mint);padding:.58rem 1rem;color:var(--bg);background:var(--mint);text-decoration:none;font-weight:680}.button:hover{color:#101414;background:#e6fff2}.drawing{margin:0;border:1px solid var(--line);background:#111918}.drawing svg{display:block;width:100%;height:auto}.capt{display:block;border-top:1px solid var(--line);padding:.72rem 1rem;color:var(--soft)}section{border-top:1px solid var(--line);padding:clamp(2.6rem,6vw,5rem) 0}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:end;margin-bottom:1.6rem}.section-head h2{margin-top:.45rem}.section-head p:last-child{color:var(--soft);max-width:43ch}/* Selected-work cards: isolated from the other sections. */
+#work .work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+#work .project{position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid var(--line);background:var(--panel);transition:border-color .2s,box-shadow .2s,transform .2s}
+#work .project-visual{position:relative;margin:0;background:#111918;border-bottom:1px solid var(--line);overflow:hidden}
+#work .project-visual svg{width:100%;height:auto;display:block;aspect-ratio:16/10}
+#work .project-visual .trace{transition:opacity .2s,stroke .2s;opacity:.65}
+#work .project-visual .accent{transition:opacity .2s,transform .2s;transform-origin:center;transform-box:fill-box;opacity:.8}
+#work .project-body{display:flex;flex-direction:column;flex:1;gap:.8rem;padding:1.15rem}
+#work .project-heading{display:flex;flex-direction:column;gap:.46rem}
+#work .project-body h3{font-size:clamp(1.35rem,2.1vw,1.68rem);line-height:1.12}
+#work .project-desc{color:var(--soft);font-size:1rem}
+#work .demo-label{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;color:var(--soft);font:.875rem/1.45 var(--mono);margin-top:auto;padding-top:.8rem;border-top:1px solid var(--line)}
+#work .demo-label strong{color:var(--ochre);font-weight:600}
+#work .project-link{display:inline-flex;align-self:flex-start;align-items:center;font-weight:680;text-decoration:none;border:1px solid var(--line);padding:.45rem .7rem;margin-top:.1rem;min-height:44px;transition:background .2s,border-color .2s,color .2s}
+#work .project-link::after{content:"";position:absolute;inset:0;z-index:1}
+#work .project:focus-within{outline:2px solid var(--ochre);outline-offset:4px}
+#work .project:focus-within .project-link{background:var(--mint);border-color:var(--mint);color:var(--bg)}
+#work .project:focus-within .trace{opacity:1;stroke:var(--mint)}
+#work .project:focus-within .accent{opacity:1;transform:scale(1.06)}
+@media(hover:hover){#work .project:hover{transform:translateY(-3px);border-color:var(--mint);box-shadow:0 9px 24px #0005}#work .project:hover .project-link{background:var(--mint);border-color:var(--mint);color:var(--bg)}#work .project:hover .trace{opacity:1;stroke:var(--mint)}#work .project:hover .accent{opacity:1;transform:scale(1.06)}}
+@media(max-width:920px){#work .work{grid-template-columns:1fr}#work .project{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.1fr)}#work .project-visual{display:flex;align-items:center;border-bottom:0;border-right:1px solid var(--line)}#work .project-body{padding:1.15rem}}
+@media(max-width:620px){#work .project{display:flex;flex-direction:column}#work .project-visual{border-right:0;border-bottom:1px solid var(--line)}#work .project-body{padding:1rem}}
+@media(prefers-reduced-motion:reduce){#work .project,#work .project-visual .trace,#work .project-visual .accent,#work .project-link{transition:none}#work .project:hover,#work .project:hover .accent,#work .project:focus-within .accent{transform:none}}
+.timeline{border-top:1px solid var(--line)}.role{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1.4rem;border-bottom:1px solid var(--line);padding:1.2rem .7rem}.role .meta{color:var(--ochre)}.role h3{margin-bottom:.4rem}.role p:last-child{color:var(--soft)}.focus-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}.focus-grid article{padding:1.3rem}.focus-grid article+article{border-left:1px solid var(--line)}.focus-grid h3{margin:.4rem 0 .65rem}.focus-grid p:last-child{color:var(--soft)}.contact{display:flex;align-items:center;justify-content:space-between;gap:1.4rem}.contact h2{margin:.4rem 0}.contact p:last-child{color:var(--soft)}footer{border-top:1px solid var(--line);padding:1.2rem 0;color:var(--soft);font:.875rem var(--mono)}.skip{position:absolute;top:-4rem;left:1rem;background:var(--bg);padding:.5rem;z-index:1}.skip:focus{top:1rem}
+@media(max-width:720px){.wrap{width:calc(100% - 2rem)}.hero,.section-head{grid-template-columns:1fr}.hero{padding:3rem 0}.drawing{max-width:29rem}.role{grid-template-columns:1fr;gap:.4rem;padding:1rem .25rem}.focus-grid{grid-template-columns:1fr}.focus-grid article+article{border-left:0;border-top:1px solid var(--line)}.contact{align-items:flex-start;flex-direction:column}.bar .wrap{gap:.6rem}nav{gap:.5rem .7rem}}
+
+/* Employer tabs: scoped to Experience only. */
+#experience .employer-tabs[hidden],#experience .experience-panels .role[hidden]{display:none!important}
+#experience .has-employer-tabs{min-width:0}
+#experience.has-employer-tabs .experience-switcher{border:1px solid var(--line);background:var(--panel)}
+#experience .employer-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+#experience .employer-tab{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:3.7rem;padding:.75rem 1rem;background:var(--bg);border:0;color:var(--soft);font:650 1rem/1.3 system-ui,-apple-system,sans-serif;text-align:center;cursor:pointer;transition:color .15s,background .15s}
+#experience .employer-tab[aria-selected="true"]{background:var(--panel);color:var(--mint)}
+#experience .employer-tab[aria-selected="true"]::after{content:"";position:absolute;bottom:0;left:0;right:0;height:4px;background:var(--mint)}
+#experience .employer-tab:focus-visible{outline:2px solid var(--ochre);outline-offset:-5px;z-index:1;color:var(--ink)}
+@media(hover:hover){#experience .employer-tab:hover{color:var(--ink);background:#20302b}}
+#experience.has-employer-tabs .experience-panels{border:0}
+#experience.has-employer-tabs .experience-panels .role{grid-template-columns:minmax(8rem,.65fr) minmax(0,2fr);gap:clamp(1.2rem,4vw,3rem);padding:clamp(1.25rem,3vw,2.3rem);min-height:12rem;border:0;align-content:start}
+#experience.has-employer-tabs .role>.meta{padding-top:.25rem;line-height:1.65}
+#experience.has-employer-tabs .role h3{font-size:clamp(1.5rem,3vw,2.15rem);margin-bottom:.8rem}
+#experience.has-employer-tabs .role p:last-child{max-width:66ch}
+#experience .experience-points{margin:0;padding-inline-start:1.25em;max-width:66ch;color:var(--soft);font-size:1rem}
+#experience .experience-points li{padding-inline-start:.2em}
+#experience .experience-points li+li{margin-top:.45rem}
+#experience .experience-points li::marker{color:var(--mint)}
+#experience .experience-points strong{color:var(--ink);font-weight:680}
+#experience .experience-context{color:var(--soft);max-width:66ch;margin:0 0 .7rem}
+#experience .experience-panels .role:focus-visible{outline:2px solid var(--ochre);outline-offset:-4px}
+@media(max-width:620px){#experience .employer-tab{font-size:.95rem;min-height:3.5rem;padding:.7rem .4rem;overflow-wrap:normal}#experience.has-employer-tabs .experience-panels .role{grid-template-columns:minmax(0,1fr);gap:.65rem;min-height:14rem;padding:1.2rem}#experience.has-employer-tabs .role>.meta{padding-top:0}#experience.has-employer-tabs .role h3{font-size:1.5rem}}
+@media(prefers-reduced-motion:reduce){#experience .employer-tab{transition:none}}
+
+/* Personal photographs: preserve the original images' aspect ratio and the project's color system. */
+.hero-media{display:grid;gap:.9rem;min-width:0;max-width:29rem}
+.hero-portrait{margin:0;border:1px solid var(--line);background:var(--panel);overflow:hidden}
+.hero-portrait img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}
+.hero-media .drawing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center}
+.hero-media .drawing svg{border-right:1px solid var(--line)}
+.hero-media .drawing .capt{border-top:0;padding:.8rem;font-size:.8rem;overflow-wrap:anywhere}
+#experience .experience-photographs{grid-column:1/-1;min-width:0;margin-top:.3rem;border-top:1px solid var(--line);padding-top:1.3rem}
+#experience .experience-photographs h4{margin:0 0 1rem;color:var(--mint);font:.875rem/1.45 var(--mono);letter-spacing:.035em;text-transform:uppercase}
+#experience .photo-grid{display:grid;grid-template-columns:minmax(0,2.37fr) minmax(0,1fr);gap:1rem}
+#experience .photo-card{margin:0;min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--bg)}
+#experience .photo-card .photo-frame{display:flex;align-items:center;justify-content:center;background:#0d1110;min-width:0;aspect-ratio:16/9;overflow:hidden}
+#experience .photo-card:nth-child(2) .photo-frame{aspect-ratio:3/4}
+#experience .photo-card img{display:block;max-width:100%;width:100%;height:100%;object-fit:contain}
+#experience .photo-card figcaption{padding:1rem;color:var(--soft);flex:1;border-top:1px solid var(--line);font-size:.95rem;line-height:1.5}
+#experience .photo-card figcaption strong{display:block;color:var(--ink);font-size:1.05rem;margin-bottom:.35rem}
+@media(max-width:720px){.hero-media{width:100%;max-width:29rem;margin-inline:auto}}
+@media(max-width:720px){#experience .photo-grid{grid-template-columns:minmax(0,1fr)}#experience .photo-card .photo-frame,#experience .photo-card:nth-child(2) .photo-frame{aspect-ratio:auto;height:auto;min-height:0}#experience .photo-card img{width:100%;height:auto;max-height:30rem}#experience .photo-card figcaption{padding:.8rem}}
+
+/* University engineering highlight; separate from the public synthetic demos. */
+#engineering-roots .baja-gallery{display:grid;grid-template-columns:minmax(0,2.657fr) minmax(0,1fr);gap:1rem}
+#engineering-roots .baja-photo{min-width:0;margin:0;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line)}
+#engineering-roots .baja-photo .photo-frame{display:block;min-width:0;background:#0d1110;overflow:hidden}
+#engineering-roots .baja-photo img{display:block;width:100%;height:auto;object-fit:contain}
+#engineering-roots .baja-photo figcaption{flex:1;border-top:1px solid var(--line);color:var(--soft);padding:1rem;font-size:.95rem;line-height:1.5}
+#engineering-roots .baja-photo strong{display:block;color:var(--ink);font-size:1.05rem;margin-bottom:.35rem}
+@media(max-width:720px){#engineering-roots .baja-gallery{grid-template-columns:minmax(0,1fr)}#engineering-roots .baja-photo:nth-child(2) img{max-height:34rem;object-fit:contain}}
+
+/* A compact, personal gallery distinct from engineering projects. */
+#beyond-engineering .personal-layout{display:grid;grid-template-columns:minmax(0,.68fr) minmax(0,1fr);gap:clamp(1rem,4vw,3rem);align-items:start}
+#beyond-engineering .personal-intro h2{margin:.45rem 0 .85rem}
+#beyond-engineering .personal-intro p:last-child{color:var(--soft);max-width:30ch}
+#beyond-engineering .personal-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:42.5rem}
+#beyond-engineering .personal-photo{min-width:0;margin:0;background:var(--panel);border:1px solid var(--line)}
+#beyond-engineering .personal-photo .photo-frame{display:block;background:#0d1110;aspect-ratio:1;overflow:hidden}
+#beyond-engineering .personal-photo img{display:block;width:100%;height:100%;object-fit:contain}
+#beyond-engineering .personal-photo figcaption{border-top:1px solid var(--line);padding:.8rem;color:var(--ink);font-weight:650;line-height:1.4}
+@media(max-width:720px){#beyond-engineering .personal-layout{grid-template-columns:minmax(0,1fr)}#beyond-engineering .personal-gallery{max-width:100%}}
+@media(max-width:420px){#beyond-engineering .personal-gallery{grid-template-columns:minmax(0,1fr)}#beyond-engineering .personal-photo{max-width:330px}}
+
+/* Industry visit is separate from employer-specific tab content. */
+#experience .industry-visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,2.5rem);margin:1.5rem 0 0;padding:1rem;border:1px solid var(--line);background:var(--panel)}
+#experience .industry-visit .photo-frame{display:block;min-width:0;max-width:32rem}
+#experience .industry-visit img{display:block;width:100%;height:auto}
+#experience .industry-visit figcaption{min-width:0}
+#experience .industry-visit h3{margin:.45rem 0 .65rem;font-size:clamp(1.3rem,2.3vw,1.8rem)}
+#experience .industry-visit figcaption p:last-child{color:var(--soft)}
+@media(max-width:720px){#experience .industry-visit{grid-template-columns:minmax(0,1fr);gap:1rem}}
+
+/* Academic qualifications: compact, responsive rows. */
+#engineering-roots .education-credentials{list-style:none;margin:0 0 2rem;padding:0;border:1px solid var(--line);background:var(--panel)}
+#engineering-roots .education-credentials li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(.8rem,3vw,2rem);padding:1.1rem clamp(1rem,3vw,1.6rem);align-items:start}
+#engineering-roots .education-credentials li+li{border-top:1px solid var(--line)}
+#engineering-roots .education-credentials h3{font-size:clamp(1.2rem,2vw,1.45rem);margin-bottom:.4rem}
+#engineering-roots .education-credentials .meta{color:var(--ochre)}
+#engineering-roots .education-description{color:var(--soft);min-width:0;overflow-wrap:break-word}
+#engineering-roots .education-description strong{color:var(--ink);font-weight:680}
+#engineering-roots .baja-intro{margin:0 0 1rem}
+#engineering-roots .baja-intro h3{margin:.4rem 0 .55rem}
+#engineering-roots .baja-intro p:last-child{color:var(--soft)}
+@media(max-width:720px){#engineering-roots .education-credentials li{grid-template-columns:minmax(0,1fr);gap:.4rem}}
+
+/* Academic coursework card links to the original verified ePortfolio. */
+#engineering-roots .academic-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1rem,4vw,2.5rem);border:1px solid var(--line);background:var(--panel);margin-top:1.2rem;padding:clamp(1.15rem,3vw,1.8rem);align-items:start}
+#engineering-roots .academic-card h3{font-size:clamp(1.4rem,3vw,2.1rem);margin:.55rem 0 .8rem}
+#engineering-roots .academic-card .meta{color:var(--ochre);margin-bottom:.7rem}
+#engineering-roots .academic-card .academic-copy{color:var(--soft);margin-bottom:1rem}
+#engineering-roots .academic-card .academic-link{display:inline-flex;padding:.65rem .9rem;min-height:44px;align-items:center;border:1px solid var(--mint);text-decoration:none;font-weight:650}
+#engineering-roots .academic-card .academic-link:hover{background:var(--mint);color:var(--bg)}
+#engineering-roots .course-projects{padding-left:1.2rem;margin:.65rem 0 0;color:var(--soft);min-width:0}
+#engineering-roots .course-projects li+li{margin-top:.38rem}
+#engineering-roots .course-projects li::marker{color:var(--mint)}
+@media(max-width:720px){#engineering-roots .academic-card{grid-template-columns:minmax(0,1fr)}}
+
+/* Interactive perception workflow, isolated to the introductory visual. */
+.hero-workflow{min-width:0;border:1px solid var(--line);background:var(--panel);padding:.9rem;display:grid;gap:.7rem}
+.hero-workflow h2{font-size:1.2rem;letter-spacing:-.025em;margin:.15rem 0 0}
+.hero-workflow .workflow-controls[hidden],.hero-workflow .workflow-stage[hidden]{display:none!important}
+.hero-workflow .workflow-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem}
+.hero-workflow .workflow-control{min-width:0;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--soft);font:650 .85rem/1.2 var(--mono);padding:.5rem .2rem;cursor:pointer}
+.hero-workflow .workflow-control[aria-pressed="true"]{border-color:var(--mint);background:#22372f;color:var(--mint)}
+.hero-workflow .workflow-control:focus-visible{outline:2px solid var(--ochre);outline-offset:2px}
+@media(hover:hover){.hero-workflow .workflow-control:hover{border-color:var(--mint);color:var(--ink)}}
+.hero-workflow .workflow-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);gap:.75rem;align-items:center;min-height:6.6rem}
+.hero-workflow .workflow-stage svg{display:block;width:100%;height:auto;border:1px solid var(--line);background:#111918}
+.hero-workflow .workflow-stage h3{font-size:1.02rem;letter-spacing:-.015em;line-height:1.25;margin:0 0 .35rem}
+.hero-workflow .workflow-stage p{font-size:.89rem;line-height:1.45;color:var(--soft)}
+.hero-workflow .workflow-note{font:.75rem/1.35 var(--mono);color:var(--soft);padding-top:.6rem;border-top:1px solid var(--line)}
+@media(max-width:360px){.hero-workflow{padding:.7rem;gap:.6rem}.hero-workflow .workflow-stage{grid-template-columns:minmax(0,1fr);gap:.6rem}.hero-workflow .workflow-stage svg{max-width:100%;max-height:8rem}.hero-workflow .workflow-control{font-size:.78rem}}
+
+/* Patent applications: clearly distinguish submitted filings from grants. */
+#patents .patent-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+#patents .patent-card{min-width:0;display:flex;flex-direction:column;gap:.75rem;border:1px solid var(--line);background:var(--panel);padding:clamp(1.15rem,3vw,1.7rem)}
+#patents .patent-card h3{font-size:clamp(1.25rem,2.4vw,1.65rem);line-height:1.24;overflow-wrap:anywhere}
+#patents .patent-card .patent-number{font:650 1.05rem/1.4 var(--mono);color:var(--mint);overflow-wrap:anywhere}
+#patents .patent-card .patent-metadata{color:var(--soft);margin-top:auto;border-top:1px solid var(--line);padding-top:.85rem}
+#patents .patent-status{font:.875rem/1.4 var(--mono);color:var(--ochre)}
+@media(max-width:720px){#patents .patent-grid{grid-template-columns:minmax(0,1fr)}}
+/* Innovation workshop photographs, scoped to the Patents & innovation section. */
+#patents .workshop-card{margin-top:1.25rem;border:1px solid var(--line);background:var(--panel);padding:clamp(1rem,3vw,1.6rem)}
+#patents .workshop-card h3{font-size:clamp(1.5rem,3vw,2.15rem);margin:.4rem 0 .65rem}
+#patents .workshop-description{color:var(--soft);max-width:70ch;margin-bottom:1.2rem}
+#patents .workshop-gallery{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:repeat(2,auto);gap:.8rem;align-items:stretch}
+#patents .workshop-photo{margin:0;min-width:0;display:flex;align-items:center;justify-content:center;background:#0d1110;border:1px solid var(--line);overflow:hidden}
+#patents .workshop-photo:first-child{grid-row:span 2}
+#patents .workshop-photo img{display:block;width:100%;height:auto}
+#patents .workshop-note{color:var(--soft);margin-top:.65rem;font-size:.875rem}
+@media(max-width:720px){#patents .workshop-gallery{grid-template-columns:minmax(0,1fr);grid-template-rows:none}#patents .workshop-photo:first-child{grid-row:auto}}
+
+/* Professional introductory panel: portrait-first, with a separate workflow strip. */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;align-items:stretch;padding:clamp(1.5rem,3.5vw,3rem) 0 clamp(2.5rem,5vw,4rem)}
+.hero-introduction{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.4fr);align-items:center;gap:clamp(1.8rem,5vw,4.4rem);padding:clamp(1.4rem,5vw,4rem);background:#eef1eb;color:#192724;border:1px solid #ccd6ce;border-radius:1.25rem}
+.hero .hero-portrait{margin:0 auto;display:grid;justify-items:center;gap:.9rem;border:0;background:transparent;overflow:visible;width:min(100%,19.5rem)}
+.hero .hero-portrait img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:7px solid #dae8df;box-shadow:0 0 0 1px #a9c0b1}
+.hero .hero-portrait figcaption{font:.875rem/1.4 var(--mono);color:#435c51;text-align:center}
+.hero-copy{min-width:0}
+.hero-copy .eyebrow{color:#2e6550;font-weight:700;letter-spacing:.12em}
+.hero-copy h1{font:700 clamp(2.5rem,5.3vw,4.8rem)/1.03 Georgia,'Times New Roman',serif;letter-spacing:-.045em;margin:.55rem 0 .7rem;color:#192724}
+.hero-role{font-size:clamp(1rem,2.1vw,1.32rem);color:#2e6550;font-weight:700;line-height:1.35;margin-bottom:1.15rem}
+.hero-copy .lead{font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:600;letter-spacing:-.025em;line-height:1.35;max-width:35ch}
+.hero-copy .intro{color:#40534b;font-size:1rem;line-height:1.65;max-width:62ch;margin:.9rem 0 1.5rem}
+.hero-copy .links{gap:.75rem 1.15rem}
+.hero-copy .links a:not(.button){color:#244b3b;font-weight:600}
+.hero-copy .links a:not(.button):hover{color:#162f27}
+.hero-copy .button{background:#214a3c;border:1px solid #214a3c;color:#fff;border-radius:.4rem;min-height:44px;display:inline-flex;align-items:center}
+.hero-copy .button:hover{background:#17352b}
+.hero-copy a:focus-visible{outline-color:#1a5840}
+.hero-media{max-width:none;width:100%;margin:0}
+.hero-media .hero-workflow{grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:.7rem 1.5rem;align-items:center;padding:clamp(1rem,3vw,1.5rem);border-radius:.75rem}
+.hero-media .hero-workflow > div:first-child{grid-column:1;grid-row:1}
+.hero-media .hero-workflow .workflow-controls{grid-column:1;grid-row:2}
+.hero-media .hero-workflow .workflow-stages{grid-column:2;grid-row:1/3;min-width:0}
+.hero-media .hero-workflow .workflow-stage{grid-template-columns:minmax(0,.75fr) minmax(0,1.2fr)}
+.hero-media .hero-workflow .workflow-stage svg{max-width:11rem}
+.hero-media .hero-workflow .workflow-note{grid-column:1/-1}
+@media(max-width:760px){.hero-introduction{grid-template-columns:minmax(0,1fr);gap:1.4rem;padding:1.5rem}.hero .hero-portrait{width:min(64%,13rem);gap:.55rem}.hero-copy h1{font-size:clamp(2.5rem,8vw,3.5rem)}.hero-copy .lead{max-width:none}.hero-media .hero-workflow{grid-template-columns:minmax(0,1fr);gap:.8rem}.hero-media .hero-workflow > div:first-child,.hero-media .hero-workflow .workflow-controls,.hero-media .hero-workflow .workflow-stages,.hero-media .hero-workflow .workflow-note{grid-column:auto;grid-row:auto}}
+@media(max-width:360px){.hero-introduction{padding:1.15rem}.hero-copy .links{gap:.6rem 1rem}.hero-media .hero-workflow .workflow-stage{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap"><a class="mark" href="#main" aria-label="Manoj Kumar U home">MK</a><nav aria-label="Main"><a href="#experience">Experience</a><a href="#engineering-roots">Education</a><a href="#work">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero">
+<div class="hero-introduction">
+<figure class="hero-portrait"><img src="photos/manoj-portrait.webp" alt="Professional portrait of Manoj Kumar U" width="873" height="873" fetchpriority="high"><figcaption>Chennai, India</figcaption></figure>
+<div class="hero-copy"><h1>Hello, I’m Manoj</h1>
+<p class="hero-role">Computer vision &amp; autonomous systems</p>
+<p class="lead">I bring perception algorithms closer to real-world vehicle behaviour.</p>
+<p class="intro">I’m a Computer Vision Function Owner at Valeo, with 8+ years across embedded software, ADAS integration and vehicle validation. My focus is camera calibration, visual localisation and multi-sensor integration. I’m also an AI orchestrator, championing a culture of AI adoption within my organisation.</p>
+<div class="links"><a class="button" href="#experience">Explore my experience</a><a href="#work">Projects</a><a href="https://github.com/UDAYAMANOJ">GitHub</a><a href="https://www.linkedin.com/in/connectwithmanoju">LinkedIn</a></div>
+</div></div>
+<div class="hero-media">
+<div class="hero-workflow" id="hero-workflow" aria-labelledby="workflow-heading">
+<div><p class="eyebrow">AUTONOMY · EXPLORE THE WORKFLOW</p><h2 id="workflow-heading">From pixels to proven behaviour</h2></div>
+<div class="workflow-controls" role="group" aria-label="Explore perception stages" hidden>
+<button class="workflow-control" type="button" data-stage="align" aria-pressed="true" aria-controls="workflow-stage-align">Align</button>
+<button class="workflow-control" type="button" data-stage="fuse" aria-pressed="false" aria-controls="workflow-stage-fuse">Fuse</button>
+<button class="workflow-control" type="button" data-stage="validate" aria-pressed="false" aria-controls="workflow-stage-validate">Validate</button>
+</div>
+<div class="workflow-stages" aria-live="polite">
+<div class="workflow-stage" id="workflow-stage-align">
+<svg viewBox="0 0 180 112" aria-hidden="true" focusable="false"><defs><pattern id="hero-grid-align" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#25342f"/></pattern></defs><rect width="180" height="112" fill="url(#hero-grid-align)"/><g fill="none" stroke="#527165"><path d="M16 87h148M90 14v82"/><path d="M25 80 90 22 155 80" stroke-dasharray="4 4"/><path d="M33 32l114 18M33 48l114 18M33 64l114 18M33 32v32M71 38v32M109 44v32M147 50v32" stroke-width="1.2"/></g><g fill="#a8f4cd"><circle cx="33" cy="32" r="3"/><circle cx="71" cy="54" r="3"/><circle cx="109" cy="60" r="3"/><circle cx="147" cy="82" r="3"/></g><g stroke="#f2cc8f" stroke-width="1.7"><path d="M71 54 65 49m44 11 4-6m34 28 7 4"/></g><text x="10" y="102" font-family="monospace" font-size="9" fill="#b5c0b9">CAMERA GEOMETRY</text></svg>
+<div><h3>Align the cameras</h3><p>Map camera observations into a shared vehicle coordinate frame.</p></div>
+</div>
+<div class="workflow-stage" id="workflow-stage-fuse" hidden>
+<svg viewBox="0 0 180 112" aria-hidden="true" focusable="false"><defs><pattern id="hero-grid-fuse" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#25342f"/></pattern></defs><rect width="180" height="112" fill="url(#hero-grid-fuse)"/><path d="M62 93 18 23Q62 8 112 26Z" fill="#a8f4cd" fill-opacity=".12" stroke="#65947e"/><path d="M118 93 65 26Q112 8 163 23Z" fill="#f2cc8f" fill-opacity=".1" stroke="#b69b70"/><g fill="none" stroke="#a8f4cd"><rect x="82" y="35" width="27" height="24" rx="3"/><path d="M90 47h11m-5.5-5v10"/></g><g fill="#f2cc8f"><circle cx="95" cy="47" r="3"/><circle cx="87" cy="50" r="2"/><circle cx="104" cy="46" r="2"/></g><g fill="#294539" stroke="#a8f4cd"><rect x="53" y="86" width="18" height="12" rx="2"/><rect x="109" y="86" width="18" height="12" rx="2"/></g><text x="10" y="13" font-family="monospace" font-size="9" fill="#b5c0b9">CROSS-SENSOR VIEW</text></svg>
+<div><h3>Make signals agree</h3><p>Combine sensor observations in space and time to understand the scene.</p></div>
+</div>
+<div class="workflow-stage" id="workflow-stage-validate" hidden>
+<svg viewBox="0 0 180 112" aria-hidden="true" focusable="false"><defs><pattern id="hero-grid-validate" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#25342f"/></pattern></defs><rect width="180" height="112" fill="url(#hero-grid-validate)"/><g stroke="#527165" fill="none"><path d="M19 20v67h144"/><path d="M28 38h129M28 68h129" stroke-dasharray="4 4"/></g><path d="M27 78 52 66 76 46 101 44 125 28 155 24" stroke="#a8f4cd" stroke-width="2" stroke-dasharray="5 4" fill="none"/><path d="M27 82 52 70 76 53 101 40 125 38 155 26" stroke="#f2cc8f" stroke-width="2" fill="none"/><circle cx="125" cy="38" r="4" fill="#f2cc8f" stroke="#111918"/><g fill="#b5c0b9" font-family="monospace" font-size="9"><text x="22" y="101">EXPECTED / OBSERVED</text></g></svg>
+<div><h3>Prove the behaviour</h3><p>Check what the vehicle actually does against acceptance criteria.</p></div>
+</div>
+</div>
+</div>
+<script>
+(()=>{const root=document.getElementById('hero-workflow');
+const group=root.querySelector('.workflow-controls');const controls=Array.from(group.querySelectorAll('button'));
+const stages=Array.from(root.querySelectorAll('.workflow-stage'));
+function select(button){controls.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+stages.forEach(stage=>{stage.hidden=stage.id!==button.getAttribute('aria-controls');});}
+controls.forEach(button=>button.addEventListener('click',()=>select(button)));group.hidden=false;})();
+</script></div></div>
+<section id="experience" aria-labelledby="exp-head"><div class="section-head"><div><p class="eyebrow">CAREER</p><h2 id="exp-head">Experience</h2></div><p>From writing and validating embedded software to owning perception delivery with engineering teams and customers.</p></div>
+<div class="experience-switcher">
+<div class="employer-tabs" hidden>
+<button type="button" class="employer-tab" id="exp-tab-valeo" data-employer="valeo">Valeo</button>
+<button type="button" class="employer-tab" id="exp-tab-aptiv" data-employer="aptiv">Aptiv</button>
+<button type="button" class="employer-tab" id="exp-tab-gm" data-employer="gm">General Motors</button>
+</div>
+<div class="timeline experience-panels">
+<article class="role" id="exp-panel-valeo"><p class="meta"><time datetime="2022-11-04">4 Nov 2022</time>–present</p><div><h3>Valeo · Computer Vision Function Owner</h3><ul class="experience-points"><li>Own parking perception delivery across camera calibration, visual odometry, visual SLAM and multi-sensor integration; coordinate <strong>20+</strong> cross-functional colleagues.</li><li>Supported automated-parking delivery across <strong>3 pre-production platforms</strong> with <strong>95%+</strong> obstacle-detection performance under relevant vehicle-validation conditions.</li><li>Led algorithm, data and validation teams through SIL, PIL, HIL and VIL testing; represented perception integration and customer acceptance on site in South Korea.</li><li>Initiated an automated-parking prototype and coordinated <strong>15 core contributors</strong> and <strong>50+ cross-functional partners</strong> through a vehicle demonstration in Mumbai.</li><li>Previously Senior Engineer in Technology Management: coordinated a <strong>24-node</strong> roof-electronics integration, completing a demonstrator within <strong>6 months</strong> for a German OEM.</li></ul></div>
+<div class="experience-photographs" aria-labelledby="valeo-photo-head"><h4 id="valeo-photo-head">On-site &amp; leadership</h4><div class="photo-grid">
+<figure class="photo-card"><div class="photo-frame"><img src="photos/korea-joint-test.webp" alt="Group photo of colleagues in high-visibility vests at the joint test site in South Korea" width="1600" height="900" loading="lazy" decoding="async"></div><figcaption><strong>Joint testing in South Korea</strong>Working with Chinese and Korean teams during an on-site joint test to bring up ADAS functions for HKMC (Hyundai Motor Company).</figcaption></figure>
+<figure class="photo-card"><div class="photo-frame"><img src="photos/leading-others.webp" alt="Manoj with his trainer at the Leading Others leadership training" width="1200" height="1600" loading="lazy" decoding="async"></div><figcaption><strong>Leading Others training</strong>With my trainer during the Valeo-conducted and sponsored leadership programme, following my manager’s nomination to participate.</figcaption></figure>
+</div></div>
+</article>
+<article class="role" id="exp-panel-aptiv"><p class="meta"><time datetime="2021-05-24">24 May 2021</time>–<wbr><time datetime="2022-11-03">3 Nov 2022</time></p><div><h3>Aptiv · ADAS Product Owner</h3><ul class="experience-points"><li>Owned a multi-supplier <strong>L2/L2+</strong> ADAS programme bringing together <strong>Mobileye, Ford, Valeo and Aptiv</strong>, covering automatic emergency braking, forward collision warning and lane keeping assist.</li><li>Aligned approximately <strong>20 cross-functional teams</strong> across system and software architecture, interfaces and integration.</li><li>Drove camera–radar fusion integration, latency resolution, vehicle-level validation and customer acceptance through production launch.</li><li>Previously an embedded software developer; supported a <strong>3-party</strong> camera-based road mapping and localisation programme.</li></ul></div></article>
+<article class="role" id="exp-panel-gm"><p class="meta"><time datetime="2018-07-23">23 Jul 2018</time>–<wbr><time datetime="2021-05-19">19 May 2021</time></p><div><h3>General Motors / GMTCI–TCS · Embedded Software</h3><p class="experience-context">Combined GM-related work period, including continuation under TCS.</p><ul class="experience-points"><li>Validated the engine control module (ECM) and transmission control module (TCM), including ECU communications and diagnostics on test benches.</li><li>Developed AUTOSAR base software (CAN communication and UDS diagnostics) across <strong>3 EV programmes</strong>: EV Hummer propulsion systems, Corvette and Chevrolet Bolt.</li><li>Received <strong>Beyond Excellence</strong> recognition for code fixes addressing critical issues on EV Hummer and Corvette programmes.</li><li>Led a software-in-the-loop on hardware-in-the-loop (SIL on HIL) pilot and established its test process.</li></ul></div></article>
+</div>
+</div>
+<script>
+/* Progressive enhancement: the original roles remain readable if JavaScript is unavailable. */
+(()=>{
+  const section=document.getElementById('experience');
+  const tablist=section.querySelector('.employer-tabs');
+  const tabs=Array.from(tablist.querySelectorAll('.employer-tab'));
+  const panels=tabs.map(tab=>section.querySelector('#exp-panel-'+tab.dataset.employer));
+  if(!tabs.length || panels.some(panel=>!panel)) return;
+  tablist.setAttribute('role','tablist');
+  tablist.setAttribute('aria-label','Employers');
+  tablist.setAttribute('aria-orientation','horizontal');
+  function activate(index,focus=false){
+    tabs.forEach((tab,i)=>{
+      const selected=i===index;
+      tab.setAttribute('aria-selected',String(selected));
+      tab.tabIndex=selected?0:-1;
+      panels[i].hidden=!selected;
+    });
+    if(focus)tabs[index].focus();
+  }
+  tabs.forEach((tab,index)=>{
+    tab.setAttribute('role','tab');
+    tab.setAttribute('aria-controls',panels[index].id);
+    panels[index].setAttribute('role','tabpanel');
+    panels[index].setAttribute('aria-labelledby',tab.id);
+    panels[index].tabIndex=0;
+    tab.addEventListener('click',()=>activate(index));
+    tab.addEventListener('keydown',event=>{
+      let next;
+      switch(event.key){
+        case 'ArrowRight': next=(index+1)%tabs.length;break;
+        case 'ArrowLeft': next=(index+tabs.length-1)%tabs.length;break;
+        case 'Home': next=0;break;
+        case 'End': next=tabs.length-1;break;
+        default:return;
+      }
+      event.preventDefault();activate(next,true);
+    });
+  });
+  activate(0);section.classList.add('has-employer-tabs');tablist.hidden=false;
+})();
+</script>
+<figure class="industry-visit"><div class="photo-frame"><img src="photos/renault-nissan-tech-centre.webp" alt="Group photograph during the technical visit, in front of an Interior Experience display" width="512" height="236" loading="lazy" decoding="async"></div><figcaption><p class="tag">INDUSTRY ENGAGEMENT</p><h3>Renault Nissan Tech Centre</h3><p>Group photograph from my technical visit.</p></figcaption></figure>
+</section>
+<section id="engineering-roots" aria-labelledby="roots-head"><div class="section-head"><div><p class="eyebrow">ACADEMIC BACKGROUND · E-BAJA</p><h2 id="roots-head">Education &amp; engineering roots</h2></div><p>Electrical engineering, artificial intelligence and finance.</p></div>
+<ul class="education-credentials" aria-label="Academic qualifications">
+<li><div><h3>BITS Pilani</h3><p class="meta"><time datetime="2023">2023</time></p></div><p class="education-description"><strong>Postgraduate Diploma in Finance.</strong> Applied financial modelling to BOM, cost and commercial proposal trade-offs.</p></li>
+<li><div><h3>University of Texas at Austin</h3><p class="meta"><time datetime="2020">2020</time></p></div><p class="education-description"><strong>Postgraduate Program in Machine Learning &amp; Artificial Intelligence.</strong> Included computer-vision foundations.</p></li>
+<li><div><h3>Anna University</h3><p class="meta"><time datetime="2018">2018</time></p></div><p class="education-description"><strong>B.E. Electrical &amp; Electronics Engineering.</strong> Top 10% of department; led a 25-member SAE E-Baja electric ATV team and helped found TEDxSriSairamIT.</p></li>
+</ul>
+<div class="baja-intro"><p class="tag">UNDERGRADUATE ENGINEERING PROJECT</p><h3>Electric Baja vehicle</h3><p>My undergraduate Baja vehicle project: I led a 25-member student team developing an electric all-terrain vehicle.</p></div>
+<div class="baja-gallery">
+<figure class="baja-photo"><div class="photo-frame"><img src="photos/baja-build-stages.webp" alt="Six images showing Baja chassis CAD, digital vehicle models, chassis fabrication, the assembled vehicle and Team Supernova's event bay" width="800" height="491" loading="lazy" decoding="async"></div><figcaption><strong>From CAD to physical build</strong>Design models, chassis fabrication and vehicle assembly, stage by stage.</figcaption></figure>
+<figure class="baja-photo"><div class="photo-frame"><img src="photos/baja-in-cockpit.webp" alt="Manoj seated inside the yellow Baja vehicle chassis with teammates around him" width="512" height="835" loading="lazy" decoding="async"></div><figcaption><strong>Inside the vehicle</strong>Seated in our Baja build with my teammates.</figcaption></figure>
+</div>
+<article class="academic-card" aria-labelledby="aiml-head"><div><p class="tag">POSTGRADUATE COURSEWORK</p><h3 id="aiml-head">Artificial intelligence &amp; machine learning</h3><p class="meta">ePortfolio coursework: Nov 2019 – Jan 2021</p><p class="academic-copy">Post Graduate Program in Artificial Intelligence and Machine Learning via Great Learning. My academic ePortfolio documents projects across computer vision, machine learning and natural language processing.</p><a class="academic-link" href="https://eportfolio.mygreatlearning.com/manoj-kumar-u">View academic ePortfolio</a></div><div><p class="tag">SELECTED COURSE PROJECTS</p><ul class="course-projects"><li>Vehicle silhouette classification using PCA and SVM</li><li>Face-mask segmentation and detection with transfer learning</li><li>Street-view digit recognition using neural networks</li><li>Sentiment and sarcasm classification using word embeddings and LSTM</li><li>Product recommendations using collaborative filtering</li></ul></div></article>
+</section>
+<section id="patents" aria-labelledby="patents-head"><div class="section-head"><div><p class="eyebrow">RESEARCH &amp; INVENTION</p><h2 id="patents-head">Patents &amp; innovation</h2></div><p>Two filed patent applications spanning vehicle communication and visual localisation.</p></div>
+<div class="patent-grid">
+<article class="patent-card"><p class="patent-status">FILED · EP PATENT APPLICATION</p><h3>Peer Monitoring System</h3><p class="patent-number">EP25184003.9</p><p class="patent-metadata">Subsequent filing and product usage discussed on 13–14 Apr 2026.</p></article>
+<article class="patent-card"><p class="patent-status">FILED · DE PATENT APPLICATION</p><h3>Improving Localization and Mapping Accuracy in MLCP with Visual SLAM Using Semantic Floor, Pillar Labels and Wi-Fi/BLE Signal Strength</h3><p class="patent-number">DE 102025148427.9</p><p class="patent-metadata">Filed <time datetime="2025-11-21">21 Nov 2025</time>.</p></article>
+</div>
+<article class="workshop-card" aria-labelledby="workshop-head">
+<p class="tag">INNOVATION LEADERSHIP · DESIGN THINKING</p>
+<h3 id="workshop-head">Problem with your Problem</h3>
+<p class="workshop-description">I hosted this design thinking and innovation workshop to encourage colleagues to reframe problems and nurture a culture of innovation across the company.</p>
+<div class="workshop-gallery">
+<div class="workshop-photo"><img src="photos/workshop-host.webp" alt="Manoj facilitating the workshop beside a board of sticky notes, with colleagues seated around the room" width="1400" height="1051" loading="lazy" decoding="async"></div>
+<div class="workshop-photo"><img src="photos/workshop-presentation.webp" alt="Manoj presenting a problem-reframing slide to workshop participants" width="1400" height="1051" loading="lazy" decoding="async"></div>
+<div class="workshop-photo"><img src="photos/workshop-discussion.webp" alt="Manoj speaking with the group during the design thinking workshop" width="1400" height="1051" loading="lazy" decoding="async"></div>
+</div>
+</article></section>
+<section id="work" aria-labelledby="work-head"><div class="section-head"><div><p class="eyebrow">PUBLIC PROJECTS</p><h2 id="work-head">Selected work</h2></div><p>Clean-room demos using simulated or synthetic data, separate from employer systems and customer work.</p></div>
+<div class="work">
+<article class="project"><figure class="project-visual"><svg viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><pattern id="cardgrid-a" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#25342f"/></pattern></defs><rect width="320" height="200" fill="url(#cardgrid-a)"/><g font-family="monospace" font-size="11" fill="#b5c0b9"><text x="17" y="24">MESSAGE CONTRACT</text><text x="17" y="181">INTERFACE / ACCEPTANCE</text></g><g fill="#152523" stroke="#527165" stroke-width="1.5"><rect x="16" y="73" width="81" height="49" rx="3"/><rect x="119" y="56" width="82" height="83" rx="3"/><rect x="223" y="73" width="81" height="49" rx="3"/></g><g fill="#a8f4cd" font-family="monospace" font-size="10" text-anchor="middle"><text x="56.5" y="101">INPUT</text><text x="160" y="79">CONTRACT</text><text x="263.5" y="101">CHECK</text></g><g class="trace" fill="none" stroke="#8adbb3" stroke-width="2" stroke-dasharray="4 3"><path d="M97 98h22m82 0h22M160 139v22h103v-39"/></g><g class="accent" fill="#f2cc8f"><circle cx="107" cy="98" r="3"/><circle cx="212" cy="98" r="3"/></g><g stroke="#a8f4cd" stroke-width="2" stroke-linecap="round"><path d="M137 94h46m-46 11h30m-30 11h40"/></g></svg></figure><div class="project-body"><div class="project-heading"><p class="tag">SYSTEM INTEGRATION</p><h3>Autonomy Interface Lab</h3></div><p class="project-desc">Simulated message contracts, component boundaries, and acceptance tests. A way to make assumptions about what components send and expect testable.</p><p class="demo-label"><strong>SIMULATED DEMO</strong><span>Concept illustration · not actual data</span></p><a class="project-link" href="https://github.com/UDAYAMANOJ/autonomy-interface-lab" aria-label="Source for Autonomy Interface Lab">View source</a></div></article>
+<article class="project"><figure class="project-visual"><svg viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><pattern id="cardgrid-b" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#25342f"/></pattern></defs><rect width="320" height="200" fill="url(#cardgrid-b)"/><g fill="#b5c0b9" font-family="monospace" font-size="11"><text x="17" y="24">SYNTHETIC SCENE</text><text x="17" y="181">DETECTION / ESTIMATE</text></g><g fill="none" stroke="#527165"><path d="M16 158h288M160 36v122M35 46h250z"/><path d="M51 138 160 53 269 138" stroke-dasharray="5 5"/></g><g class="trace" stroke="#8adbb3" stroke-width="1.8" fill="none"><rect x="54" y="68" width="74" height="70"/><rect x="192" y="53" width="66" height="61"/><path d="M128 103h64m-101 0V82m134 1V65" stroke-dasharray="5 4"/></g><g fill="#65947e"><circle cx="69" cy="124" r="2"/><circle cx="80" cy="90" r="2"/><circle cx="106" cy="115" r="2"/><circle cx="206" cy="77" r="2"/><circle cx="242" cy="94" r="2"/><circle cx="212" cy="99" r="2"/><circle cx="147" cy="143" r="2"/><circle cx="179" cy="131" r="2"/><circle cx="272" cy="139" r="2"/></g><g class="accent" fill="none" stroke="#f2cc8f" stroke-width="2"><circle cx="91" cy="103" r="6"/><path d="M91 103l18-15"/><circle cx="225" cy="83" r="6"/><path d="M225 83l12 15"/></g></svg></figure><div class="project-body"><div class="project-heading"><p class="tag">PERCEPTION VALIDATION</p><h3>Perception Validation Notebook</h3></div><p class="project-desc">A reproducible synthetic evaluation of object classification and direction estimates. The notebook shows how to inspect errors rather than relying on a single headline metric.</p><p class="demo-label"><strong>SYNTHETIC DEMO</strong><span>Concept illustration · not actual data</span></p><a class="project-link" href="https://github.com/UDAYAMANOJ/perception-validation-notebook" aria-label="Source for Perception Validation Notebook">View source</a></div></article>
+<article class="project"><figure class="project-visual"><svg viewBox="0 0 320 200" aria-hidden="true" focusable="false"><defs><pattern id="cardgrid-c" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#25342f"/></pattern></defs><rect width="320" height="200" fill="url(#cardgrid-c)"/><g font-family="monospace" font-size="11" fill="#b5c0b9"><text x="17" y="24">SCENARIO DASHBOARD</text><text x="17" y="181">READINESS / DELIVERY</text></g><rect x="17" y="41" width="286" height="117" rx="3" stroke="#527165" fill="#152523"/><g stroke="#35423d"><path d="M17 80h286m-286 39h286m106-78v117"/></g><g fill="#a8f4cd" font-family="monospace" font-size="10"><text x="30" y="64">VALIDATION</text><text x="30" y="102">STAFFING</text><text x="30" y="141">DELIVERY</text></g><g stroke="#527165" stroke-width="3" stroke-linecap="round"><path d="M126 60h157m-157 39h157m-157 39h157"/></g><g class="trace" stroke="#a8f4cd" stroke-width="3" stroke-linecap="round"><path d="M126 60h82m-82 39h115m-115 39h55"/></g><g class="accent" fill="#f2cc8f"><circle cx="208" cy="60" r="5"/><circle cx="241" cy="99" r="5"/><circle cx="181" cy="138" r="5"/></g></svg></figure><div class="project-body"><div class="project-heading"><p class="tag">DELIVERY &amp; RELEASE</p><h3>ADAS Program Control Tower</h3></div><p class="project-desc">An interactive synthetic dashboard connecting validation readiness, staffing and delivery risk. Includes a scenario to explore what changes when test coverage slips.</p><p class="demo-label"><strong>SYNTHETIC DEMO</strong><span>Concept illustration · not actual data</span></p><a class="project-link" href="https://github.com/UDAYAMANOJ/Adas-program-control-tower" aria-label="Source for ADAS Program Control Tower">View source</a></div></article>
+</div></section>
+<section aria-labelledby="focus-head"><div class="section-head"><div><p class="eyebrow">TOOLKIT</p><h2 id="focus-head">Technical focus</h2></div><p>What I use to connect software behavior to measurable outcomes on a vehicle.</p></div><div class="focus-grid"><article><p class="tag">SENSING</p><h3>Perception &amp; localization</h3><p>Camera calibration, visual SLAM and multi-sensor integration.</p></article><article><p class="tag">IMPLEMENTATION</p><h3>Embedded &amp; interfaces</h3><p>C++, Python, AUTOSAR, CAN and diagnostics. Currently building depth in ROS 2.</p></article><article><p class="tag">EVIDENCE</p><h3>Validation &amp; delivery</h3><p>Requirements, acceptance tests, and software- and vehicle-in-the-loop validation.</p></article></div></section>
+<section id="beyond-engineering" aria-labelledby="beyond-head"><div class="personal-layout"><div class="personal-intro"><p class="eyebrow">OUTSIDE WORK</p><h2 id="beyond-head">Beyond engineering</h2><p>Fitness, friendship and a little adventure.</p></div>
+<div class="personal-gallery">
+<figure class="personal-photo"><div class="photo-frame"><img src="photos/gym-friends.webp" alt="Manoj and two gym buddies posing together in the gym" width="1097" height="1107" loading="lazy" decoding="async"></div><figcaption>With my gym buddies</figcaption></figure>
+<figure class="personal-photo"><div class="photo-frame"><img src="photos/skydiving.webp" alt="Manoj tandem skydiving above a palm-shaped island" width="330" height="330" loading="lazy" decoding="async"></div><figcaption>Skydiving</figcaption></figure>
+</div></div></section>
+<section class="contact" id="contact" aria-labelledby="contact-head"><div><p class="eyebrow">GET IN TOUCH</p><h2 id="contact-head">Let’s talk autonomy.</h2><p>I’m interested in perception, robotics integration and taking ideas from code to real-world tests.</p></div><div class="links"><a class="button" href="https://www.linkedin.com/in/connectwithmanoju">Connect on LinkedIn</a><a href="https://github.com/UDAYAMANOJ">Browse GitHub</a></div></section>
+</main><footer><div class="wrap">Manoj Kumar U · Engineering portfolio</div></footer></body></html>
